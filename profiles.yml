@@ -1,0 +1,8 @@
+subscription_analytics_warehouse:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: warehouse.duckdb
+      schema: main
+      threads: 4
