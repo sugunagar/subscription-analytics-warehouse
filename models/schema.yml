@@ -1,0 +1,192 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: One clean row per customer (deduped, dates parsed).
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: signup_date
+        tests: [not_null]
+      - name: region
+        tests:
+          - accepted_values:
+              values: ['North America', 'Europe', 'Asia Pacific', 'Latin America']
+
+  - name: stg_subscriptions
+    description: One row per subscription spell with explicit churn dates.
+    columns:
+      - name: subscription_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+      - name: initial_plan_name
+        tests:
+          - accepted_values:
+              values: ['Basic', 'Plus', 'Premium']
+      - name: billing_period
+        tests:
+          - accepted_values:
+              values: ['monthly', 'annual']
+      - name: end_reason
+        tests:
+          - accepted_values:
+              values: ['voluntary', 'involuntary']
+              quote: true
+
+  - name: stg_payments
+    description: One row per payment attempt (deduped by payment_id).
+    columns:
+      - name: payment_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+      - name: payment_status
+        tests:
+          - accepted_values:
+              values: ['successful', 'failed', 'refunded']
+      - name: amount_usd
+        tests: [not_null]
+
+  - name: stg_usage_events
+    columns:
+      - name: event_id
+        tests: [unique, not_null]
+      - name: customer_id
+        tests:
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
+
+  - name: stg_plan_changes
+    columns:
+      - name: subscription_id
+        tests:
+          - relationships:
+              to: ref('stg_subscriptions')
+              field: subscription_id
+      - name: new_plan_name
+        tests:
+          - accepted_values:
+              values: ['Basic', 'Plus', 'Premium']
+
+  - name: stg_cancellations
+    columns:
+      - name: subscription_id
+        tests:
+          - unique
+          - relationships:
+              to: ref('stg_subscriptions')
+              field: subscription_id
+
+  - name: int_customer_spells
+    description: Spells with spell_number, reactivation flag and derived churn month.
+    columns:
+      - name: subscription_id
+        tests: [unique, not_null]
+      - name: end_reason
+        tests:
+          - accepted_values:
+              values: ['voluntary', 'involuntary']
+
+  - name: int_subscription_months
+    description: Active-at-month-end subscription months; MRR backbone.
+    columns:
+      - name: subscription_id
+        tests: [not_null]
+      - name: monthly_recurring_price_usd
+        tests: [not_null]
+      - name: plan_name
+        tests:
+          - accepted_values:
+              values: ['Basic', 'Plus', 'Premium']
+
+  - name: int_payment_recovery
+    columns:
+      - name: failed_payment_id
+        tests: [unique, not_null]
+
+  - name: int_customer_usage
+    columns:
+      - name: customer_id
+        tests: [not_null]
+
+  - name: fct_monthly_revenue
+    description: >
+      MRR (contracted recurring price, from int_subscription_months) kept
+      separate from cash_collected_usd (successful payments minus refunds,
+      from stg_payments).
+    columns:
+      - name: month
+        tests: [unique, not_null]
+      - name: mrr_usd
+        description: Sum of monthly recurring plan price, active at month-end. Annual/12.
+        tests: [not_null]
+      - name: cash_collected_usd
+        description: Successful payments minus refunds in the month. Never call this MRR.
+        tests: [not_null]
+
+  - name: fct_churn
+    description: One row per churned spell; churn_month = first month not active at month-end.
+    columns:
+      - name: subscription_id
+        tests: [unique, not_null]
+      - name: churn_type
+        tests:
+          - accepted_values:
+              values: ['voluntary', 'involuntary']
+
+  - name: dim_customers
+    description: One row per customer across all spells; LTV is lifetime cash.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: customer_status
+        tests:
+          - accepted_values:
+              values: ['active', 'churned']
+
+  - name: fct_cohort_retention
+    columns:
+      - name: cohort_month
+        tests: [not_null]
+      - name: retention_pct
+        tests: [not_null]
+
+  - name: dim_customer_plan_history
+    description: SCD Type 2 plan history from snap_subscription_plan.
+    columns:
+      - name: subscription_id
+        tests: [not_null]
+      - name: plan_name
+        tests:
+          - accepted_values:
+              values: ['Basic', 'Plus', 'Premium']
+
+  - name: fct_product_usage
+    columns:
+      - name: month
+        tests: [unique, not_null]
+
+exposures:
+  - name: subscription_kpi_chart_page
+    type: dashboard
+    maturity: low
+    url: https://github.com/sugunagar/subscription-analytics-warehouse
+    description: >
+      Optional simple chart page over the marts (not built yet). Declared as
+      an exposure so dbt lineage reaches the dashboard layer.
+    depends_on:
+      - ref('fct_monthly_revenue')
+      - ref('fct_churn')
+      - ref('fct_cohort_retention')
+      - ref('fct_product_usage')
+    owner:
+      name: Suguna Garmidi
