@@ -2,6 +2,9 @@
 
 [![dbt build](https://github.com/sugunagar/subscription-analytics-warehouse/actions/workflows/dbt.yml/badge.svg)](https://github.com/sugunagar/subscription-analytics-warehouse/actions/workflows/dbt.yml)
 
+**Showcase dashboard:** https://sugunagar.github.io/subscription-analytics-warehouse/dashboard/  
+*(Static showcase page built from the dbt marts — the project itself is the SQL/dbt warehouse underneath.)*
+
 A small analytics warehouse that turns messy raw subscription data into
 tested, documented KPI tables. Dashboards prove you can *show* data; this
 project proves the layer underneath — clean tables, one definition per
