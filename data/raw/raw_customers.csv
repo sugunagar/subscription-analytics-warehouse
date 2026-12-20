@@ -1,0 +1,1213 @@
+customer_id,signup_date,region,acquisition_channel
+cust_00698,10/09/2026,Asia Pacific,Referral
+cust_00803,05/28/2026,North America,Social
+cust_00637,01-Dec-2025,Latin America,Organic
+cust_00151,2026-06-20,Asia Pacific,Social
+cust_00673,2026-02-06,North America,Partner
+cust_00410,01/02/2026,North America,Organic
+cust_00161,10/20/2026,Asia Pacific,Paid Search
+cust_01175,2025-02-22,North America,Paid Search
+cust_00660,11/28/2026,Europe,Social
+cust_00680,20-Dec-2025,Latin America,Referral
+cust_00862,03/19/2026,North America,Organic
+cust_00306,12-Feb-2026,North America,Organic
+cust_00932,03/21/2025,Latin America,Partner
+cust_01086,21-Oct-2026,North America,Organic
+cust_01176,13-Jun-2026,Europe,Social
+cust_00561,11/01/2026,Asia Pacific,Social
+cust_00564,04/23/2026,Europe,Referral
+cust_00011,22-Feb-2026,North America,Organic
+cust_00800,01/18/2025,North America,Partner
+cust_00148,07-Dec-2025,Asia Pacific,Partner
+cust_00994,18-Dec-2025,Asia Pacific,Referral
+cust_01062,21-Jun-2026,Europe,Organic
+cust_00339,09/08/2026,Asia Pacific,Organic
+cust_00847,2026-01-20,North America,Referral
+cust_00602,2026-02-20,North America,Paid Search
+cust_00499,10/26/2025,Europe,Paid Search
+cust_00669,2025-08-23,North America,Social
+cust_00467,2025-07-01,North America,Paid Search
+cust_00261,14-Mar-2026,North America,Organic
+cust_00957,21-Jul-2026,Europe,Paid Search
+cust_00421,04/09/2026,Europe,Social
+cust_00591,10-Aug-2026,Asia Pacific,Partner
+cust_00419,20-Jan-2025,North America,Social
+cust_00987,2025-09-11,Europe,Referral
+cust_00543,18-Jan-2026,North America,Social
+cust_00019,05-Sep-2026,Europe,Partner
+cust_00253,2026-09-12,Europe,Partner
+cust_00142,24-Oct-2025,Latin America,Referral
+cust_00848,02/25/2026,North America,Organic
+cust_00174,11/20/2026,Europe,Social
+cust_00789,2025-06-13,North America,Organic
+cust_00192,2026-08-10,North America,Social
+cust_00831,17-Jun-2025,Asia Pacific,Organic
+cust_00351,2026-10-18,North America,Social
+cust_00291,05/13/2026,Europe,Organic
+cust_00815,2025-02-19,North America,Paid Search
+cust_00808,07-Jun-2025,Europe,Organic
+cust_00354,2025-05-15,North America,Paid Search
+cust_01163,02/22/2026,Asia Pacific,Partner
+cust_00843,10/24/2025,North America,Partner
+cust_00796,12/24/2025,Asia Pacific,Partner
+cust_01131,07/28/2025,North America,Partner
+cust_00611,05/18/2026,North America,Paid Search
+cust_00951,12/05/2025,Latin America,Partner
+cust_00733,09/28/2025,Europe,Paid Search
+cust_01068,04/24/2025,North America,Organic
+cust_00392,2026-07-15,Europe,Organic
+cust_01144,2025-09-15,Latin America,Referral
+cust_00276,2026-09-08,Europe,Paid Search
+cust_00538,09-Aug-2026,Europe,Social
+cust_01133,09/03/2026,North America,Partner
+cust_01183,03/20/2026,Europe,Organic
+cust_00558,01-Aug-2025,Asia Pacific,Partner
+cust_01030,24-Aug-2025,Asia Pacific,Organic
+cust_01114,2026-03-18,North America,Partner
+cust_00739,03/04/2026,North America,Social
+cust_00087,10-Nov-2026,Europe,Partner
+cust_01113,11/25/2026,Asia Pacific,Partner
+cust_00864,2026-01-25,North America,Social
+cust_00447,09-Aug-2025,Asia Pacific,Partner
+cust_00528,2025-12-11,North America,Paid Search
+cust_01033,2026-03-14,North America,Partner
+cust_00845,2026-08-25,Latin America,Organic
+cust_00649,05/23/2026,Europe,Referral
+cust_01161,19-Feb-2025,Asia Pacific,Organic
+cust_00610,2026-09-21,Europe,Paid Search
+cust_01047,2026-01-28,Asia Pacific,Organic
+cust_00123,22-Jun-2025,North America,Organic
+cust_00288,10/24/2026,Europe,Partner
+cust_00119,11-Dec-2025,North America,Partner
+cust_00406,2026-11-19,North America,Referral
+cust_00197,10/23/2026,North America,Organic
+cust_00420,01/23/2026,Asia Pacific,Referral
+cust_00325,28-Aug-2026,North America,Paid Search
+cust_00150,2025-01-23,Latin America,Social
+cust_00794,16-Jun-2025,North America,Referral
+cust_01066,06/15/2025,Europe,Organic
+cust_00998,2025-04-27,North America,Social
+cust_00426,25-Aug-2026,North America,Referral
+cust_00983,13-Aug-2026,North America,Paid Search
+cust_00249,28-Oct-2026,Europe,Paid Search
+cust_00490,2026-11-03,North America,Paid Search
+cust_00567,06/24/2025,Asia Pacific,Referral
+cust_00236,22-Sep-2025,Asia Pacific,Referral
+cust_00974,17-Aug-2025,Europe,Paid Search
+cust_00979,08/19/2025,Europe,Referral
+cust_00945,25-Jul-2025,North America,Organic
+cust_00035,2026-05-04,North America,Organic
+cust_01001,09/10/2025,North America,Social
+cust_00367,2025-05-01,Europe,Organic
+cust_01034,05-Nov-2026,Europe,Paid Search
+cust_00170,2025-11-04,North America,Partner
+cust_00158,07/13/2026,North America,Organic
+cust_00749,2025-06-06,Latin America,Organic
+cust_00342,2025-09-21,North America,Organic
+cust_00613,2026-06-23,Latin America,Organic
+cust_00071,28-Jun-2025,Asia Pacific,Partner
+cust_00357,16-Jun-2026,North America,Paid Search
+cust_01003,27-Oct-2026,Asia Pacific,Partner
+cust_00299,2026-07-10,Europe,Paid Search
+cust_00686,05/15/2026,Europe,Paid Search
+cust_00769,03/21/2026,Asia Pacific,Social
+cust_00722,07/01/2026,Europe,Partner
+cust_00372,2025-10-20,Europe,Organic
+cust_00056,10/04/2026,Asia Pacific,Partner
+cust_00359,10/20/2026,North America,Social
+cust_01156,2025-02-09,North America,Social
+cust_00504,2026-04-16,Europe,Social
+cust_00813,09/15/2025,Europe,Referral
+cust_00384,13-Nov-2025,Europe,Referral
+cust_00209,10/23/2025,Asia Pacific,Social
+cust_01173,07/16/2026,Europe,Referral
+cust_00386,18-Apr-2025,Asia Pacific,Organic
+cust_00229,09/02/2025,Latin America,Partner
+cust_01072,07-Apr-2026,Latin America,Partner
+cust_01081,08/03/2025,Europe,Paid Search
+cust_00759,2026-08-26,North America,Referral
+cust_00628,14-Jun-2025,Latin America,Organic
+cust_01124,2026-09-24,North America,Organic
+cust_00290,2026-06-21,North America,Partner
+cust_00651,04-Sep-2026,North America,Partner
+cust_00185,11/11/2025,North America,Referral
+cust_00557,2026-06-05,Asia Pacific,Referral
+cust_00909,10/21/2026,Asia Pacific,Partner
+cust_00458,2026-11-17,North America,Paid Search
+cust_00186,2026-02-05,Asia Pacific,Partner
+cust_00956,2026-06-07,North America,Social
+cust_00437,2026-02-12,Europe,Social
+cust_01166,06/17/2026,North America,Partner
+cust_00890,26-Dec-2025,North America,Partner
+cust_01024,07/22/2026,North America,Social
+cust_00982,2025-05-14,Asia Pacific,Organic
+cust_00166,2026-04-19,Europe,Referral
+cust_00393,04/07/2026,Europe,Organic
+cust_01063,2026-09-01,North America,Social
+cust_00691,2025-02-21,North America,Organic
+cust_01162,2025-03-27,North America,Social
+cust_00732,08/17/2026,Asia Pacific,Paid Search
+cust_00111,2025-05-12,North America,Partner
+cust_00623,11/21/2026,North America,Paid Search
+cust_00006,19-May-2025,North America,Partner
+cust_00693,2025-10-13,Latin America,Referral
+cust_00859,2026-03-14,North America,Social
+cust_01073,11/28/2026,North America,Referral
+cust_00259,22-Jan-2025,North America,Organic
+cust_00255,2025-06-19,Latin America,Social
+cust_00413,2026-07-24,Asia Pacific,Partner
+cust_00332,2026-11-20,Asia Pacific,Partner
+cust_00731,03/28/2026,North America,Partner
+cust_00272,07-Aug-2026,North America,Referral
+cust_00284,01/21/2025,North America,Paid Search
+cust_00431,01/11/2025,North America,Paid Search
+cust_00281,10-May-2026,Latin America,Paid Search
+cust_00227,08/10/2026,North America,Social
+cust_00066,05/23/2026,Europe,Paid Search
+cust_00347,2025-01-14,North America,Paid Search
+cust_01145,24-Oct-2025,North America,Organic
+cust_00770,24-Jun-2026,Asia Pacific,Partner
+cust_00865,12-May-2025,Europe,Paid Search
+cust_00167,2026-10-04,Europe,Social
+cust_00216,05-Oct-2026,Europe,Paid Search
+cust_00657,08/11/2026,North America,Social
+cust_00725,2026-05-03,North America,Social
+cust_00514,22-Nov-2025,North America,Social
+cust_00643,2025-10-23,North America,Partner
+cust_00860,21-Aug-2025,Asia Pacific,Social
+cust_01080,2026-10-25,Latin America,Partner
+cust_00839,2026-07-11,North America,Social
+cust_01048,2025-03-01,Europe,Social
+cust_00917,11/25/2026,Europe,Organic
+cust_00580,24-May-2026,North America,Social
+cust_00104,13-Nov-2026,North America,Social
+cust_00531,03/19/2026,North America,Paid Search
+cust_00407,2025-10-25,Asia Pacific,Partner
+cust_00536,21-Apr-2025,North America,Referral
+cust_01055,18-Jan-2025,North America,Organic
+cust_00959,09/21/2026,Asia Pacific,Organic
+cust_00687,10/22/2025,North America,Referral
+cust_00436,10/18/2025,Latin America,Organic
+cust_00239,20-Nov-2025,Latin America,Social
+cust_00513,2025-02-12,North America,Partner
+cust_00109,2026-07-19,Europe,Partner
+cust_00755,09/08/2025,North America,Referral
+cust_00350,21-Apr-2026,North America,Organic
+cust_01010,2026-10-19,Europe,Referral
+cust_00033,05-Jun-2025,Asia Pacific,Referral
+cust_00031,2026-04-26,North America,Organic
+cust_00333,2026-09-06,Asia Pacific,Partner
+cust_00877,11/12/2026,Europe,Partner
+cust_00016,22-Aug-2026,Latin America,Social
+cust_00793,2026-06-11,Europe,Organic
+cust_00930,03/11/2026,Europe,Referral
+cust_00896,2025-04-04,North America,Partner
+cust_00976,27-Nov-2026,Latin America,Organic
+cust_00140,2026-01-27,Europe,Paid Search
+cust_00183,11/27/2025,North America,Referral
+cust_00361,09-May-2026,Europe,Partner
+cust_00409,01/10/2026,North America,Partner
+cust_00091,2025-10-15,Europe,Referral
+cust_00378,09/22/2025,North America,Paid Search
+cust_00232,11/17/2026,North America,Organic
+cust_01085,2026-03-18,Europe,Social
+cust_00108,06/01/2026,North America,Partner
+cust_00863,2025-05-02,Europe,Referral
+cust_00335,2026-02-28,North America,Paid Search
+cust_00605,12-Aug-2025,Europe,Partner
+cust_00458,2026-11-17,North America,Paid Search
+cust_00012,11/04/2026,Asia Pacific,Paid Search
+cust_00601,10/05/2025,Europe,Social
+cust_00671,02-Jul-2026,Latin America,Organic
+cust_00801,09/25/2026,North America,Paid Search
+cust_00494,04-Aug-2026,Europe,Social
+cust_00697,21-Feb-2026,Europe,Social
+cust_00110,05-Nov-2026,North America,Organic
+cust_00799,14-Jan-2026,Europe,Social
+cust_00792,2026-11-19,North America,Referral
+cust_00397,01/24/2026,North America,Partner
+cust_00573,09/26/2026,Asia Pacific,Organic
+cust_00779,27-Oct-2026,North America,Organic
+cust_00645,07/03/2026,North America,Partner
+cust_00287,04/03/2026,North America,Partner
+cust_00924,06-May-2026,Asia Pacific,Social
+cust_00614,24-Dec-2025,Europe,Partner
+cust_00995,19-Dec-2025,North America,Organic
+cust_00702,2026-09-26,Asia Pacific,Organic
+cust_01171,14-Oct-2025,North America,Paid Search
+cust_00390,2026-07-17,Europe,Partner
+cust_01092,25-Apr-2026,Europe,Partner
+cust_00341,2026-06-16,North America,Organic
+cust_01164,2026-07-03,Europe,Social
+cust_00927,10-Dec-2025,North America,Paid Search
+cust_00121,01-Apr-2026,Latin America,Referral
+cust_01117,2025-08-21,North America,Partner
+cust_00079,20-Aug-2025,North America,Paid Search
+cust_00854,2026-05-01,North America,Paid Search
+cust_00435,2025-10-16,Europe,Paid Search
+cust_00833,03-Jul-2026,North America,Social
+cust_00063,05/04/2025,North America,Referral
+cust_00967,2025-10-09,North America,Social
+cust_00039,01/14/2026,Europe,Partner
+cust_01054,10-Jun-2026,Europe,Referral
+cust_00929,24-May-2025,North America,Social
+cust_01025,09/15/2026,North America,Paid Search
+cust_01070,07/25/2026,Europe,Paid Search
+cust_00797,06/20/2025,North America,Paid Search
+cust_00124,12/16/2025,North America,Social
+cust_00200,02-Oct-2025,Latin America,Organic
+cust_00518,2025-01-02,Asia Pacific,Referral
+cust_00086,11/05/2026,North America,Paid Search
+cust_00633,03/03/2026,North America,Partner
+cust_00052,2025-12-16,Europe,Referral
+cust_00054,2025-07-12,Asia Pacific,Referral
+cust_00500,2026-08-02,Asia Pacific,Referral
+cust_00984,14-Jun-2026,North America,Referral
+cust_00352,20-Sep-2025,North America,Partner
+cust_00556,2025-04-27,North America,Paid Search
+cust_00215,07/14/2026,North America,Organic
+cust_00738,02-Dec-2025,North America,Social
+cust_00726,06-Feb-2026,North America,Social
+cust_00977,2025-04-23,Asia Pacific,Paid Search
+cust_00825,2025-06-26,Asia Pacific,Social
+cust_00827,2026-11-23,Europe,Paid Search
+cust_00383,09/27/2026,North America,Paid Search
+cust_00606,2026-05-24,North America,Organic
+cust_00466,2025-06-26,Asia Pacific,Organic
+cust_00986,2026-06-16,North America,Paid Search
+cust_00036,2025-08-15,Asia Pacific,Organic
+cust_01007,24-Aug-2026,North America,Organic
+cust_00931,23-Oct-2026,North America,Social
+cust_01097,2025-10-01,North America,Referral
+cust_00412,12/15/2025,North America,Organic
+cust_00962,09/24/2026,North America,Partner
+cust_00130,14-May-2026,Europe,Partner
+cust_00941,26-Jul-2026,North America,Organic
+cust_00442,03/22/2026,North America,Organic
+cust_00810,04/24/2025,Europe,Partner
+cust_00157,05-Sep-2025,North America,Organic
+cust_00279,2025-11-01,North America,Partner
+cust_01106,2026-08-13,North America,Partner
+cust_00516,2025-04-15,North America,Organic
+cust_01017,08-Jun-2025,North America,Social
+cust_00823,2025-07-13,North America,Paid Search
+cust_01155,10/14/2026,Europe,Paid Search
+cust_01115,2026-03-17,Europe,Partner
+cust_00254,2025-07-14,North America,Partner
+cust_00858,2026-08-22,North America,Social
+cust_00067,2026-11-26,North America,Referral
+cust_00850,08/27/2025,Asia Pacific,Paid Search
+cust_01174,05-Jul-2025,Europe,Referral
+cust_00103,2026-11-03,Europe,Organic
+cust_00920,12-Jul-2026,Europe,Referral
+cust_00795,08/23/2026,Europe,Referral
+cust_00328,06/14/2026,North America,Organic
+cust_00414,2026-07-25,North America,Organic
+cust_00881,05-Feb-2026,North America,Referral
+cust_01052,07/05/2026,North America,Referral
+cust_00594,12-Jan-2026,Europe,Paid Search
+cust_00747,08-Apr-2025,Asia Pacific,Social
+cust_00807,09/27/2026,Asia Pacific,Organic
+cust_00356,07/13/2026,North America,Referral
+cust_00283,2026-06-03,Latin America,Organic
+cust_01100,09/22/2025,Europe,Social
+cust_00886,08-Sep-2025,Latin America,Social
+cust_01029,2025-12-22,Latin America,Partner
+cust_01160,19-Sep-2025,North America,Organic
+cust_01194,11/09/2025,Europe,Paid Search
+cust_00245,09/07/2026,Europe,Paid Search
+cust_00240,22-Sep-2026,Asia Pacific,Organic
+cust_00471,11/26/2026,Europe,Social
+cust_00317,2026-10-14,Europe,Organic
+cust_00857,04/11/2025,North America,Partner
+cust_01112,09/06/2026,North America,Partner
+cust_01042,08/05/2025,Europe,Organic
+cust_01199,13-Aug-2025,Europe,Organic
+cust_00781,2026-01-20,Europe,Referral
+cust_00501,20-Nov-2025,North America,Partner
+cust_00363,06/10/2026,North America,Referral
+cust_01022,07/22/2025,Europe,Social
+cust_00176,15-Jan-2025,Asia Pacific,Paid Search
+cust_00285,10/05/2025,North America,Organic
+cust_00441,05/28/2026,Asia Pacific,Referral
+cust_00834,23-Nov-2026,North America,Partner
+cust_00547,15-Nov-2026,Asia Pacific,Organic
+cust_00199,2026-09-25,Europe,Organic
+cust_00757,10/09/2026,North America,Organic
+cust_00430,26-Mar-2025,Europe,Referral
+cust_00715,2025-02-04,Europe,Organic
+cust_01182,26-May-2026,North America,Social
+cust_00802,06-May-2025,Europe,Social
+cust_00014,06/19/2025,North America,Organic
+cust_00038,09/10/2025,North America,Social
+cust_01177,17-Nov-2026,North America,Referral
+cust_00128,16-Oct-2026,Europe,Paid Search
+cust_00631,07-Aug-2025,Asia Pacific,Referral
+cust_01119,10/07/2026,Europe,Referral
+cust_00527,2025-08-14,Europe,Partner
+cust_00940,10/25/2026,Europe,Organic
+cust_01088,07/14/2026,North America,Referral
+cust_00903,17-Oct-2025,Europe,Paid Search
+cust_01200,2025-02-26,North America,Referral
+cust_00887,06/04/2026,North America,Paid Search
+cust_00762,2025-12-06,Asia Pacific,Partner
+cust_00742,09/06/2026,Latin America,Partner
+cust_00960,07/15/2026,Latin America,Partner
+cust_00403,17-Oct-2026,Europe,Partner
+cust_00118,03/28/2026,Europe,Organic
+cust_00340,10/13/2026,North America,Referral
+cust_01104,10/10/2026,North America,Partner
+cust_00484,13-Jul-2025,North America,Organic
+cust_00838,21-Jun-2025,Europe,Organic
+cust_00366,20-Nov-2025,Asia Pacific,Referral
+cust_00659,10/22/2025,North America,Referral
+cust_00444,11/22/2025,North America,Paid Search
+cust_00948,2025-09-16,North America,Paid Search
+cust_00928,10/27/2025,North America,Paid Search
+cust_00908,14-Oct-2026,Europe,Organic
+cust_00745,03/12/2025,Asia Pacific,Paid Search
+cust_00532,10/08/2026,Asia Pacific,Paid Search
+cust_00723,06/05/2025,North America,Paid Search
+cust_00487,26-Jul-2026,Asia Pacific,Partner
+cust_00846,04-Apr-2026,North America,Paid Search
+cust_00852,05/14/2026,Europe,Social
+cust_00219,01/12/2025,Europe,Paid Search
+cust_00295,2025-01-09,Europe,Organic
+cust_01082,05-Apr-2026,North America,Organic
+cust_00090,18-Jul-2026,Europe,Paid Search
+cust_00493,06-Aug-2026,North America,Social
+cust_00115,11-Jul-2025,North America,Social
+cust_00451,10/04/2025,Europe,Partner
+cust_00113,2025-08-06,North America,Paid Search
+cust_00968,2026-02-16,Latin America,Social
+cust_00396,10/14/2025,Europe,Referral
+cust_01039,25-Jan-2026,Asia Pacific,Partner
+cust_00096,07/24/2026,Europe,Referral
+cust_01002,2025-08-22,North America,Organic
+cust_00404,05/02/2026,Europe,Referral
+cust_00105,18-Mar-2025,Europe,Referral
+cust_01064,07-Jul-2026,North America,Organic
+cust_00389,2025-12-19,Europe,Organic
+cust_01004,09-Sep-2025,North America,Partner
+cust_00939,07/26/2026,North America,Social
+cust_00445,04/19/2025,Latin America,Social
+cust_00955,11-Oct-2026,North America,Partner
+cust_01076,05/10/2025,North America,Partner
+cust_00588,01/02/2025,North America,Partner
+cust_00703,23-Nov-2025,North America,Partner
+cust_01012,06-Apr-2026,North America,Social
+cust_00251,06-Jun-2025,North America,Partner
+cust_00855,20-Aug-2025,North America,Referral
+cust_00728,03/26/2025,North America,Organic
+cust_01095,09/09/2025,North America,Social
+cust_00025,2025-01-18,North America,Organic
+cust_00457,2026-08-07,Europe,Organic
+cust_00709,02/20/2026,North America,Paid Search
+cust_00595,04/22/2026,Europe,Organic
+cust_00135,05-Oct-2026,Europe,Paid Search
+cust_00439,10/24/2025,North America,Referral
+cust_00717,05/04/2025,Asia Pacific,Organic
+cust_00302,03/26/2025,North America,Paid Search
+cust_00293,2026-08-01,North America,Partner
+cust_00028,2025-11-22,Asia Pacific,Referral
+cust_01152,07/19/2026,North America,Social
+cust_00682,14-Aug-2026,North America,Referral
+cust_00358,2026-04-16,North America,Organic
+cust_00763,2026-11-08,Europe,Paid Search
+cust_00997,23-Nov-2026,Europe,Referral
+cust_00470,14-Jun-2026,North America,Paid Search
+cust_00429,2026-04-02,North America,Referral
+cust_01093,09/12/2026,Europe,Social
+cust_00116,2025-06-14,North America,Referral
+cust_01098,05-May-2026,Asia Pacific,Paid Search
+cust_01149,10/03/2025,North America,Referral
+cust_00456,10-Mar-2026,North America,Organic
+cust_01091,03-Oct-2026,North America,Social
+cust_00065,15-Nov-2026,North America,Referral
+cust_00092,11-Nov-2026,North America,Partner
+cust_00114,11/22/2025,Europe,Referral
+cust_00083,06-Mar-2025,North America,Partner
+cust_00895,02/09/2025,North America,Social
+cust_00329,2025-07-24,Europe,Referral
+cust_00652,04-Oct-2025,Europe,Paid Search
+cust_00785,18-Jun-2025,North America,Referral
+cust_00009,06/05/2026,North America,Organic
+cust_00541,11-Mar-2026,Europe,Referral
+cust_00965,2026-07-10,North America,Organic
+cust_00899,2026-05-25,North America,Social
+cust_00919,06-Mar-2025,Latin America,Referral
+cust_00581,2026-06-02,Europe,Organic
+cust_00488,01/01/2025,North America,Paid Search
+cust_00622,18-Oct-2026,North America,Referral
+cust_00830,02/24/2026,North America,Referral
+cust_00310,03-Apr-2026,North America,Partner
+cust_00082,11/13/2025,Europe,Paid Search
+cust_00784,23-Nov-2026,Asia Pacific,Referral
+cust_00257,06-Sep-2025,North America,Organic
+cust_00524,17-Sep-2026,Europe,Organic
+cust_00741,2026-10-22,Latin America,Referral
+cust_00088,12/27/2025,North America,Social
+cust_00364,08/12/2025,Asia Pacific,Social
+cust_00292,04-Sep-2026,Europe,Referral
+cust_01147,2026-04-20,North America,Organic
+cust_00149,26-Aug-2025,Latin America,Organic
+cust_00644,2025-11-24,North America,Partner
+cust_00875,10-Apr-2025,North America,Organic
+cust_00081,16-May-2026,North America,Organic
+cust_01120,01/08/2026,North America,Referral
+cust_00331,2026-11-24,North America,Organic
+cust_00075,2026-07-25,North America,Referral
+cust_00907,01-Jul-2026,North America,Social
+cust_00053,10/17/2026,Latin America,Social
+cust_00655,2026-11-06,North America,Partner
+cust_00180,07/10/2025,Asia Pacific,Referral
+cust_01096,17-May-2025,North America,Paid Search
+cust_00618,08/23/2025,North America,Organic
+cust_00806,11/26/2025,Asia Pacific,Paid Search
+cust_00640,2025-03-18,North America,Referral
+cust_00559,01-May-2025,Asia Pacific,Partner
+cust_00812,2026-09-02,Europe,Partner
+cust_00718,2026-09-01,North America,Referral
+cust_00230,09/14/2026,Asia Pacific,Organic
+cust_00193,2025-02-16,North America,Organic
+cust_00553,2025-05-25,Latin America,Paid Search
+cust_00300,2026-08-10,North America,Partner
+cust_00476,09/26/2025,North America,Organic
+cust_00353,01/15/2025,North America,Partner
+cust_00562,06/04/2026,North America,Organic
+cust_00811,11-Nov-2025,North America,Social
+cust_00787,2026-04-13,Asia Pacific,Organic
+cust_00078,25-Dec-2025,North America,Paid Search
+cust_00549,02-May-2025,Latin America,Paid Search
+cust_00819,07/16/2025,North America,Paid Search
+cust_00443,11/04/2026,Latin America,Organic
+cust_00904,25-Jun-2025,Europe,Social
+cust_00266,2025-08-16,Latin America,Organic
+cust_00754,08/16/2026,Asia Pacific,Organic
+cust_00661,07/20/2026,North America,Referral
+cust_00805,2025-12-05,North America,Referral
+cust_00650,24-Jun-2026,North America,Paid Search
+cust_00910,05-Oct-2025,Europe,Referral
+cust_00771,07/06/2026,North America,Referral
+cust_00344,07/07/2026,Europe,Paid Search
+cust_00786,23-Oct-2026,North America,Organic
+cust_00790,24-Oct-2025,Latin America,Organic
+cust_01179,08/08/2026,North America,Referral
+cust_01167,2026-11-15,Europe,Social
+cust_00502,2025-06-06,North America,Organic
+cust_00658,11/26/2025,North America,Referral
+cust_00735,08/16/2025,North America,Paid Search
+cust_00453,12-Jun-2025,North America,Partner
+cust_00159,08/21/2025,North America,Organic
+cust_00545,2025-08-17,Asia Pacific,Social
+cust_00271,26-Nov-2026,Asia Pacific,Organic
+cust_00196,05/09/2026,Europe,Referral
+cust_00706,01-Jun-2026,North America,Social
+cust_00973,11/13/2026,North America,Referral
+cust_01036,2026-10-12,North America,Partner
+cust_00947,21-Sep-2026,North America,Social
+cust_00434,09/21/2025,North America,Paid Search
+cust_00177,2025-03-20,North America,Social
+cust_00505,02/13/2025,North America,Paid Search
+cust_00670,05/02/2025,North America,Partner
+cust_00878,2026-10-26,North America,Referral
+cust_00206,2025-10-25,North America,Organic
+cust_00399,2025-04-12,Europe,Paid Search
+cust_00099,2026-06-01,North America,Paid Search
+cust_00189,13-Mar-2026,Europe,Paid Search
+cust_00627,09-Aug-2026,Latin America,Paid Search
+cust_00751,03-Jul-2026,North America,Referral
+cust_00612,03/17/2025,North America,Partner
+cust_00817,07/18/2025,North America,Partner
+cust_01006,10/14/2026,North America,Social
+cust_00915,19-Feb-2025,North America,Organic
+cust_00526,2025-04-26,North America,Paid Search
+cust_00705,18-Jul-2025,Latin America,Partner
+cust_00592,20-Dec-2025,Europe,Organic
+cust_00783,10/23/2026,North America,Organic
+cust_00156,2025-06-01,Europe,Paid Search
+cust_00277,10/07/2025,Asia Pacific,Partner
+cust_01041,11-Aug-2026,North America,Referral
+cust_00898,09/16/2025,Asia Pacific,Organic
+cust_00768,11/03/2026,North America,Paid Search
+cust_01099,05/19/2025,North America,Organic
+cust_00760,16-Jun-2025,North America,Organic
+cust_00190,12/05/2025,North America,Social
+cust_00248,05/22/2026,North America,Organic
+cust_00571,2025-09-28,Europe,Organic
+cust_00097,2026-06-02,North America,Partner
+cust_00690,28-Apr-2026,North America,Paid Search
+cust_00046,2026-07-07,Latin America,Paid Search
+cust_00163,2025-07-16,North America,Social
+cust_00609,19-Apr-2026,Europe,Paid Search
+cust_00152,2026-02-18,Europe,Partner
+cust_00832,26-Dec-2025,Latin America,Paid Search
+cust_00511,11/28/2026,Latin America,Referral
+cust_00743,01-Oct-2026,North America,Social
+cust_00355,2026-01-09,North America,Social
+cust_00883,07/22/2025,North America,Organic
+cust_00089,22-Aug-2026,North America,Social
+cust_00636,2026-10-25,Europe,Partner
+cust_00015,10/25/2026,North America,Social
+cust_00469,07/16/2025,North America,Social
+cust_01140,2026-03-20,North America,Partner
+cust_00465,2026-10-01,Asia Pacific,Organic
+cust_00095,2025-09-18,North America,Referral
+cust_00663,2025-05-23,North America,Partner
+cust_00146,26-Apr-2026,Asia Pacific,Paid Search
+cust_00563,13-Apr-2025,Asia Pacific,Referral
+cust_00483,2025-09-22,North America,Organic
+cust_00178,2026-11-01,North America,Organic
+cust_00740,2026-10-01,Asia Pacific,Organic
+cust_00711,2025-02-11,North America,Partner
+cust_00734,2025-04-18,Latin America,Partner
+cust_00001,01-May-2026,North America,Paid Search
+cust_01129,11/09/2026,Europe,Partner
+cust_00188,22-Aug-2025,North America,Social
+cust_01015,2026-10-03,North America,Partner
+cust_00463,09-Jun-2026,Asia Pacific,Paid Search
+cust_00304,2026-10-08,Europe,Social
+cust_00182,19-Sep-2026,North America,Social
+cust_00913,03-Apr-2025,Latin America,Paid Search
+cust_01023,01-Jun-2026,North America,Referral
+cust_00268,17-Mar-2025,Asia Pacific,Partner
+cust_00330,18-Sep-2026,Asia Pacific,Social
+cust_00440,03-Jan-2026,North America,Referral
+cust_01058,13-Feb-2026,Asia Pacific,Partner
+cust_00070,24-Aug-2025,Asia Pacific,Organic
+cust_00263,2025-01-23,Europe,Organic
+cust_01075,04/28/2025,North America,Paid Search
+cust_00774,07/15/2026,North America,Referral
+cust_00523,08/05/2026,North America,Partner
+cust_00546,08-Dec-2025,Europe,Referral
+cust_00933,01/27/2025,Asia Pacific,Partner
+cust_01016,10-Mar-2026,North America,Organic
+cust_01126,06/13/2025,North America,Partner
+cust_01108,2025-10-13,North America,Organic
+cust_01011,2025-03-21,North America,Partner
+cust_00603,2026-07-20,North America,Organic
+cust_00963,2025-03-17,Latin America,Social
+cust_00684,08-Jul-2025,Europe,Organic
+cust_00675,09/24/2026,North America,Referral
+cust_00821,2025-04-13,North America,Paid Search
+cust_00512,10/22/2025,Europe,Social
+cust_00599,03/04/2026,North America,Organic
+cust_00992,11-Dec-2025,Asia Pacific,Referral
+cust_01165,09-Mar-2025,North America,Social
+cust_00621,07/15/2026,Europe,Paid Search
+cust_00171,2025-12-06,North America,Referral
+cust_00873,07/01/2026,North America,Organic
+cust_00925,02-May-2026,North America,Paid Search
+cust_00144,19-Jun-2025,Europe,Paid Search
+cust_00822,2025-01-16,Latin America,Organic
+cust_00639,17-Mar-2026,Asia Pacific,Organic
+cust_00125,2025-01-17,North America,Organic
+cust_00776,11/23/2026,Latin America,Paid Search
+cust_00756,2025-12-25,North America,Social
+cust_00076,2026-11-24,Europe,Partner
+cust_00720,02-Dec-2025,North America,Organic
+cust_00938,02/04/2026,Europe,Referral
+cust_00360,2026-09-22,North America,Organic
+cust_00085,04/14/2025,Europe,Social
+cust_01128,04/03/2026,Latin America,Partner
+cust_00387,06/17/2026,North America,Social
+cust_00664,2026-10-10,North America,Partner
+cust_00597,09/20/2025,North America,Paid Search
+cust_00362,16-Nov-2026,North America,Paid Search
+cust_00391,03-Apr-2025,Europe,Partner
+cust_00094,05/11/2025,Europe,Referral
+cust_00534,2026-05-15,North America,Paid Search
+cust_00311,24-Aug-2025,Latin America,Social
+cust_00721,2025-09-14,North America,Paid Search
+cust_00315,07/25/2026,Europe,Partner
+cust_00642,02-Aug-2026,Latin America,Social
+cust_00495,18-Jun-2025,Europe,Organic
+cust_00989,12/09/2025,Asia Pacific,Paid Search
+cust_01040,08/15/2026,Europe,Organic
+cust_00243,03/20/2025,North America,Referral
+cust_00692,09/26/2025,North America,Paid Search
+cust_00223,04/13/2026,Europe,Paid Search
+cust_00535,08/07/2026,Asia Pacific,Organic
+cust_00278,09/20/2026,North America,Paid Search
+cust_00818,2025-02-19,North America,Referral
+cust_00625,22-Jul-2026,North America,Paid Search
+cust_00993,04/04/2026,Asia Pacific,Social
+cust_00334,11/08/2025,North America,Organic
+cust_00699,06-Jul-2026,Latin America,Social
+cust_00975,02-Jan-2026,North America,Organic
+cust_00943,2026-09-25,North America,Organic
+cust_00405,04/23/2026,Europe,Partner
+cust_00620,07/02/2025,North America,Partner
+cust_00868,2025-07-01,Latin America,Organic
+cust_00133,2026-02-17,Europe,Paid Search
+cust_01154,02/09/2025,North America,Partner
+cust_00921,28-Oct-2026,North America,Paid Search
+cust_00900,20-Apr-2025,Asia Pacific,Paid Search
+cust_00371,2026-05-28,Europe,Paid Search
+cust_01146,09/12/2026,Asia Pacific,Organic
+cust_00242,01-Jul-2025,Asia Pacific,Paid Search
+cust_00589,03-Nov-2026,Europe,Referral
+cust_00154,09/15/2025,Europe,Social
+cust_00942,2026-06-10,Europe,Referral
+cust_00280,08/06/2026,North America,Social
+cust_00575,06/22/2026,North America,Paid Search
+cust_00007,2025-12-16,Asia Pacific,Organic
+cust_00925,02-May-2026,North America,Paid Search
+cust_00953,2026-09-21,North America,Referral
+cust_00867,23-Sep-2026,North America,Paid Search
+cust_01031,22-Jun-2025,Asia Pacific,Organic
+cust_00005,2025-04-14,North America,Referral
+cust_00021,2026-08-21,Asia Pacific,Paid Search
+cust_01172,2025-05-10,North America,Referral
+cust_00077,11/22/2026,Asia Pacific,Referral
+cust_00665,08/10/2025,North America,Referral
+cust_00999,2025-09-10,Latin America,Referral
+cust_00892,08-Jun-2026,North America,Organic
+cust_01144,2025-09-15,Latin America,Referral
+cust_00604,03/04/2026,Europe,Partner
+cust_00750,02-Sep-2026,North America,Paid Search
+cust_01069,2025-11-09,Europe,Social
+cust_00244,04/22/2025,North America,Paid Search
+cust_00837,07/09/2026,Europe,Organic
+cust_00269,08/24/2025,Asia Pacific,Partner
+cust_00707,2025-09-07,Europe,Partner
+cust_00766,19-Oct-2026,Europe,Social
+cust_00060,01/16/2026,North America,Social
+cust_00256,2025-01-11,Asia Pacific,Social
+cust_00880,25-Oct-2026,Asia Pacific,Social
+cust_00050,2026-10-14,North America,Referral
+cust_00048,08/25/2026,Europe,Partner
+cust_01005,01/08/2026,Europe,Referral
+cust_01178,2026-03-15,Latin America,Social
+cust_01000,20-Mar-2025,Asia Pacific,Social
+cust_00379,02-Jul-2026,Latin America,Referral
+cust_00587,01/23/2026,Europe,Partner
+cust_01196,2025-10-25,Latin America,Paid Search
+cust_00586,05-Jan-2026,North America,Organic
+cust_01021,2026-07-24,Europe,Social
+cust_00654,06/05/2026,North America,Paid Search
+cust_00022,02/09/2026,North America,Social
+cust_00736,17-Aug-2026,Latin America,Social
+cust_00540,02-Aug-2026,North America,Paid Search
+cust_00972,12-Dec-2025,North America,Social
+cust_00400,2026-07-03,North America,Referral
+cust_00954,25-Apr-2026,Europe,Organic
+cust_00888,02/27/2026,North America,Social
+cust_00517,16-Jan-2025,North America,Paid Search
+cust_00936,09/08/2026,Europe,Partner
+cust_00828,05/04/2025,North America,Paid Search
+cust_00051,04-Oct-2025,Europe,Paid Search
+cust_01067,10/19/2026,North America,Organic
+cust_00402,15-May-2026,Europe,Paid Search
+cust_00969,02/28/2026,Europe,Organic
+cust_00462,24-Sep-2025,Europe,Paid Search
+cust_00336,2026-09-14,Asia Pacific,Partner
+cust_00322,05/01/2026,North America,Referral
+cust_00356,07/13/2026,North America,Referral
+cust_00226,03/28/2026,Asia Pacific,Paid Search
+cust_00147,05-Feb-2026,Europe,Organic
+cust_00841,10-Apr-2026,Asia Pacific,Organic
+cust_00767,08/04/2026,North America,Social
+cust_00172,2026-10-14,Europe,Social
+cust_00101,2026-09-03,North America,Organic
+cust_00072,18-Feb-2026,Asia Pacific,Paid Search
+cust_01051,09/21/2025,Asia Pacific,Referral
+cust_00861,16-Jan-2026,Asia Pacific,Organic
+cust_00958,21-Nov-2026,Latin America,Partner
+cust_00568,28-Nov-2026,North America,Social
+cust_00394,09-Sep-2026,North America,Social
+cust_00324,2026-10-20,Asia Pacific,Organic
+cust_00712,2026-05-01,North America,Paid Search
+cust_00786,23-Oct-2026,North America,Organic
+cust_01130,11/22/2025,Europe,Paid Search
+cust_00252,27-Jun-2025,North America,Organic
+cust_00773,06/02/2026,North America,Partner
+cust_00530,19-Sep-2026,Latin America,Partner
+cust_00666,2026-09-25,North America,Paid Search
+cust_01148,02/06/2025,North America,Referral
+cust_00704,16-Aug-2025,North America,Referral
+cust_00798,2025-10-25,Asia Pacific,Partner
+cust_00018,12/27/2025,Europe,Social
+cust_00138,2026-03-05,Europe,Referral
+cust_00593,2025-12-27,Europe,Organic
+cust_00264,08/21/2026,Asia Pacific,Paid Search
+cust_00737,27-Jun-2026,Asia Pacific,Partner
+cust_00515,07/06/2025,Asia Pacific,Partner
+cust_00134,09/18/2026,Europe,Social
+cust_00380,03-Jun-2026,North America,Referral
+cust_00492,15-Aug-2025,Latin America,Organic
+cust_00455,11/27/2025,North America,Paid Search
+cust_01038,11-Apr-2026,Asia Pacific,Partner
+cust_00608,17-Nov-2026,North America,Social
+cust_00323,2025-12-15,Europe,Partner
+cust_00212,23-Apr-2026,Asia Pacific,Partner
+cust_00073,01-Sep-2025,North America,Organic
+cust_00377,09/18/2026,North America,Social
+cust_00624,01/15/2026,Europe,Partner
+cust_00542,2026-09-24,North America,Paid Search
+cust_00433,08/07/2025,North America,Partner
+cust_01151,06-Jul-2025,Asia Pacific,Partner
+cust_00169,12-Oct-2025,Asia Pacific,Partner
+cust_00550,2025-02-26,Europe,Referral
+cust_00922,2026-10-26,North America,Organic
+cust_00508,2025-10-17,North America,Organic
+cust_00912,2026-07-02,North America,Partner
+cust_01181,23-Nov-2026,North America,Social
+cust_00168,10/02/2025,Europe,Paid Search
+cust_00238,09/03/2025,North America,Social
+cust_00040,14-Oct-2025,North America,Partner
+cust_00582,2025-02-19,North America,Referral
+cust_00074,2026-06-20,North America,Organic
+cust_00537,2026-10-04,Asia Pacific,Paid Search
+cust_00879,13-Mar-2025,North America,Social
+cust_00876,2026-05-01,Asia Pacific,Paid Search
+cust_00619,2026-06-02,North America,Referral
+cust_00554,11/08/2025,Asia Pacific,Social
+cust_00869,2026-03-02,Europe,Paid Search
+cust_00520,16-Mar-2026,North America,Referral
+cust_00607,2025-02-20,North America,Social
+cust_00724,2025-01-14,Asia Pacific,Referral
+cust_01028,2025-11-11,North America,Partner
+cust_00208,2026-08-23,North America,Paid Search
+cust_00468,2025-10-24,North America,Paid Search
+cust_00656,17-Jun-2026,Europe,Social
+cust_01107,21-Mar-2026,North America,Organic
+cust_00064,06-Apr-2026,Europe,Social
+cust_00184,10/07/2025,North America,Referral
+cust_00312,15-Feb-2025,Asia Pacific,Organic
+cust_01158,27-Jul-2026,Latin America,Social
+cust_01083,23-Mar-2026,Europe,Organic
+cust_00217,03/19/2025,North America,Partner
+cust_01118,10/20/2025,North America,Social
+cust_00375,2025-01-24,Asia Pacific,Organic
+cust_00454,2025-05-25,North America,Partner
+cust_00129,27-Jun-2026,Latin America,Paid Search
+cust_00719,19-Aug-2025,North America,Partner
+cust_00961,05/03/2025,North America,Referral
+cust_00626,08/23/2026,Europe,Organic
+cust_01180,2025-03-08,North America,Paid Search
+cust_01136,2026-11-28,North America,Referral
+cust_00525,2025-05-19,Europe,Organic
+cust_00175,03-Jan-2025,Asia Pacific,Paid Search
+cust_00388,17-Apr-2025,Europe,Organic
+cust_00141,2026-02-18,North America,Partner
+cust_00758,09/28/2026,Asia Pacific,Referral
+cust_00616,06/05/2026,North America,Social
+cust_01186,2026-07-04,Europe,Partner
+cust_00214,19-May-2026,North America,Referral
+cust_00486,06-Jun-2026,North America,Referral
+cust_00427,07/01/2026,North America,Partner
+cust_00946,05/09/2026,Latin America,Paid Search
+cust_00617,05-Jun-2025,Latin America,Referral
+cust_00835,12-Jul-2025,North America,Paid Search
+cust_00871,04/16/2025,North America,Paid Search
+cust_00370,2026-05-22,North America,Paid Search
+cust_01071,2026-07-19,North America,Referral
+cust_00173,07/06/2026,Asia Pacific,Paid Search
+cust_00417,2026-09-15,Latin America,Paid Search
+cust_00058,23-Dec-2025,North America,Partner
+cust_01037,2025-09-10,North America,Social
+cust_01189,2025-04-26,North America,Partner
+cust_00132,09/17/2025,Europe,Organic
+cust_00816,2026-06-24,Europe,Referral
+cust_00034,06/19/2026,Asia Pacific,Referral
+cust_00765,2026-06-24,North America,Social
+cust_00489,2026-10-10,North America,Social
+cust_00964,16-Nov-2025,Asia Pacific,Organic
+cust_00027,2026-01-20,Asia Pacific,Referral
+cust_00804,07-Aug-2026,Europe,Organic
+cust_00520,16-Mar-2026,North America,Referral
+cust_00773,06/02/2026,North America,Partner
+cust_00220,07/22/2025,North America,Paid Search
+cust_00127,07/12/2026,North America,Partner
+cust_00646,2026-02-06,North America,Paid Search
+cust_00337,08/05/2026,Europe,Organic
+cust_00187,05/26/2026,Europe,Partner
+cust_00112,07/21/2025,Asia Pacific,Organic
+cust_00107,01/02/2025,North America,Paid Search
+cust_01043,12-Sep-2025,Latin America,Partner
+cust_01121,07/05/2026,North America,Paid Search
+cust_00647,01/12/2025,Europe,Paid Search
+cust_01087,02/28/2026,Asia Pacific,Social
+cust_00117,09/27/2025,Europe,Paid Search
+cust_00376,05/11/2026,Asia Pacific,Social
+cust_00235,2025-09-03,North America,Paid Search
+cust_00695,10/04/2025,Europe,Partner
+cust_00753,2026-07-15,North America,Partner
+cust_00327,12/18/2025,Europe,Partner
+cust_00313,2026-10-14,Latin America,Organic
+cust_00584,25-Apr-2026,North America,Partner
+cust_00708,2026-05-06,Asia Pacific,Social
+cust_00385,01/11/2026,North America,Paid Search
+cust_01090,25-Oct-2025,Europe,Referral
+cust_00884,11/21/2026,North America,Organic
+cust_00971,2026-11-10,North America,Partner
+cust_00952,2026-10-08,Asia Pacific,Referral
+cust_00498,03-Feb-2026,North America,Referral
+cust_00882,05/27/2026,North America,Organic
+cust_00338,09/16/2025,Asia Pacific,Partner
+cust_00250,22-Sep-2026,Europe,Partner
+cust_00911,15-Jul-2026,Europe,Social
+cust_01190,2026-07-25,Europe,Paid Search
+cust_00583,05/07/2025,Latin America,Social
+cust_00937,2026-02-23,North America,Organic
+cust_00897,22-Jul-2025,North America,Partner
+cust_00143,2025-09-12,Europe,Referral
+cust_00727,21-Jul-2026,North America,Organic
+cust_00479,2026-11-28,Europe,Referral
+cust_00820,2025-07-18,North America,Partner
+cust_00981,2025-03-20,North America,Referral
+cust_00521,14-May-2026,Asia Pacific,Referral
+cust_01170,19-Apr-2026,North America,Referral
+cust_01079,12-Feb-2026,North America,Social
+cust_00314,11/12/2025,Asia Pacific,Social
+cust_00615,01/12/2026,Asia Pacific,Social
+cust_00326,2025-01-02,Europe,Organic
+cust_00585,08/24/2026,Europe,Organic
+cust_00241,2026-06-14,Latin America,Partner
+cust_00777,10-Nov-2026,Europe,Paid Search
+cust_00100,2026-08-25,Europe,Paid Search
+cust_00401,2026-01-04,North America,Organic
+cust_00510,11/22/2026,North America,Partner
+cust_00696,2026-04-18,Asia Pacific,Referral
+cust_00478,2025-12-25,North America,Social
+cust_00165,12/21/2025,Asia Pacific,Referral
+cust_01168,2026-06-19,North America,Referral
+cust_00885,03-Apr-2026,Asia Pacific,Paid Search
+cust_00126,2026-10-01,Europe,Paid Search
+cust_00629,2026-10-20,Latin America,Referral
+cust_00944,06/17/2025,North America,Organic
+cust_00273,02/26/2025,Asia Pacific,Social
+cust_01159,06/08/2025,Asia Pacific,Paid Search
+cust_00914,03/25/2025,Asia Pacific,Paid Search
+cust_00205,01-Nov-2025,North America,Organic
+cust_00139,25-Oct-2025,Europe,Social
+cust_01008,2026-04-16,Asia Pacific,Referral
+cust_00298,2026-02-22,Europe,Social
+cust_00522,2026-09-11,North America,Partner
+cust_00024,16-Apr-2026,Europe,Partner
+cust_00424,11-May-2026,North America,Referral
+cust_00464,16-Jan-2025,Europe,Referral
+cust_01122,06/02/2026,North America,Partner
+cust_00069,10/16/2026,Europe,Referral
+cust_00853,06/28/2026,Asia Pacific,Partner
+cust_00579,27-May-2026,Asia Pacific,Social
+cust_00856,23-Feb-2026,Europe,Partner
+cust_00638,2025-06-03,Latin America,Partner
+cust_00950,06/20/2026,Europe,Organic
+cust_00701,2026-08-03,North America,Social
+cust_00162,07-Aug-2026,Europe,Social
+cust_00449,07/15/2025,Europe,Referral
+cust_00137,2025-09-09,Asia Pacific,Referral
+cust_00004,22-Nov-2026,North America,Social
+cust_00164,11/15/2026,Latin America,Social
+cust_01019,12-Jul-2026,North America,Referral
+cust_00136,07/18/2026,Europe,Partner
+cust_00122,05/10/2026,Latin America,Partner
+cust_00472,26-Nov-2026,Europe,Paid Search
+cust_01103,2026-06-22,North America,Referral
+cust_01035,2025-03-13,North America,Social
+cust_00829,2025-08-09,North America,Partner
+cust_00307,07-Apr-2026,North America,Paid Search
+cust_00181,03/11/2026,Asia Pacific,Partner
+cust_00635,04-Feb-2025,North America,Partner
+cust_00679,19-Oct-2026,Asia Pacific,Organic
+cust_01032,12/16/2025,North America,Organic
+cust_00677,04/11/2025,Europe,Organic
+cust_00560,2025-02-27,North America,Referral
+cust_01101,2026-09-23,Europe,Partner
+cust_01109,2026-10-28,Europe,Partner
+cust_00842,2026-08-26,Europe,Paid Search
+cust_00570,2026-11-04,Asia Pacific,Partner
+cust_00262,02/20/2026,Asia Pacific,Partner
+cust_00509,2025-07-26,North America,Social
+cust_00496,07/12/2026,North America,Paid Search
+cust_00730,08/07/2026,Latin America,Paid Search
+cust_00516,2025-04-15,North America,Organic
+cust_01053,2026-04-28,North America,Social
+cust_01110,2026-09-02,North America,Organic
+cust_00672,11/20/2026,Europe,Paid Search
+cust_00870,28-Nov-2025,North America,Partner
+cust_00824,2025-07-21,North America,Social
+cust_00049,2026-09-10,Asia Pacific,Referral
+cust_00211,09/03/2025,North America,Partner
+cust_00874,11/12/2026,North America,Organic
+cust_00374,05/20/2025,North America,Referral
+cust_00145,04/21/2026,North America,Organic
+cust_00809,07/09/2026,North America,Organic
+cust_00548,06/02/2026,North America,Paid Search
+cust_00688,09/06/2026,Europe,Referral
+cust_00506,05/10/2025,Europe,Partner
+cust_01138,25-Nov-2025,Europe,Partner
+cust_00775,12-Mar-2025,North America,Partner
+cust_00700,08-Mar-2025,Latin America,Partner
+cust_00826,2025-01-26,North America,Social
+cust_01078,19-Jul-2025,Latin America,Partner
+cust_00301,23-Nov-2026,North America,Paid Search
+cust_00260,03/03/2026,North America,Paid Search
+cust_00428,2026-04-07,Europe,Partner
+cust_00507,03-Sep-2026,North America,Social
+cust_01139,2025-01-19,Asia Pacific,Partner
+cust_01134,09/14/2026,Europe,Social
+cust_00316,20-Jan-2026,North America,Partner
+cust_00788,2025-12-07,Latin America,Social
+cust_00201,21-Oct-2026,North America,Organic
+cust_00746,05/16/2025,North America,Partner
+cust_00503,14-Jun-2026,North America,Organic
+cust_00381,25-Mar-2026,Europe,Social
+cust_00030,02/09/2026,Europe,Partner
+cust_00061,07-Nov-2026,North America,Organic
+cust_00153,2025-04-09,Europe,Partner
+cust_00566,20-Jun-2025,Latin America,Social
+cust_00966,2025-03-16,Latin America,Organic
+cust_00996,13-Jun-2026,Latin America,Social
+cust_00155,14-Sep-2026,Europe,Social
+cust_00752,16-May-2025,North America,Partner
+cust_00382,10/08/2025,North America,Referral
+cust_00303,08/16/2025,Europe,Paid Search
+cust_00179,2026-11-14,North America,Social
+cust_00422,05/07/2025,North America,Social
+cust_00477,05/21/2026,North America,Referral
+cust_01127,09-Jul-2026,Europe,Organic
+cust_00685,2026-03-25,Europe,Referral
+cust_00474,16-Sep-2026,North America,Referral
+cust_00026,2026-10-15,North America,Referral
+cust_00057,2026-02-04,Asia Pacific,Partner
+cust_00459,2026-09-03,Europe,Referral
+cust_00225,11/04/2026,North America,Partner
+cust_00029,2025-05-27,North America,Referral
+cust_00497,2026-03-16,North America,Organic
+cust_01077,2026-05-11,North America,Organic
+cust_00713,10/16/2026,North America,Partner
+cust_00023,12-Apr-2025,Asia Pacific,Partner
+cust_00634,2026-01-25,Europe,Paid Search
+cust_00002,23-Apr-2026,Europe,Partner
+cust_01143,2025-01-10,North America,Social
+cust_00678,03/08/2026,Europe,Partner
+cust_01187,11-Nov-2026,North America,Organic
+cust_00017,2026-02-09,Asia Pacific,Referral
+cust_00265,09-Apr-2025,Europe,Paid Search
+cust_00343,27-Jun-2026,Europe,Referral
+cust_00667,2025-12-04,North America,Organic
+cust_00683,2026-11-04,Latin America,Paid Search
+cust_00321,09-Jun-2025,Latin America,Referral
+cust_01061,23-Oct-2025,Latin America,Partner
+cust_00411,2026-06-09,Europe,Social
+cust_00008,2025-03-06,Europe,Paid Search
+cust_00043,26-Apr-2026,Asia Pacific,Partner
+cust_00221,2026-03-14,Asia Pacific,Referral
+cust_00578,18-May-2025,North America,Paid Search
+cust_00473,2026-02-16,North America,Organic
+cust_00482,09/07/2026,Latin America,Partner
+cust_00772,2026-02-01,North America,Referral
+cust_00294,2026-04-07,North America,Paid Search
+cust_00851,11/08/2026,Latin America,Referral
+cust_00923,2026-05-01,Asia Pacific,Social
+cust_00475,20-Nov-2026,North America,Organic
+cust_00918,12-Aug-2026,North America,Organic
+cust_00222,2026-01-28,Asia Pacific,Partner
+cust_01027,03/14/2025,North America,Referral
+cust_00481,10/27/2026,North America,Organic
+cust_01060,03-Jun-2025,Europe,Social
+cust_01057,19-Dec-2025,Europe,Partner
+cust_00432,11/11/2026,Latin America,Paid Search
+cust_00297,2025-12-20,North America,Partner
+cust_01137,09/12/2026,Europe,Partner
+cust_00037,2025-01-09,North America,Partner
+cust_00047,2026-06-20,Europe,Organic
+cust_00965,2026-07-10,North America,Organic
+cust_00552,10/14/2026,Latin America,Organic
+cust_00676,01/03/2025,North America,Organic
+cust_00247,24-Sep-2026,Europe,Social
+cust_01193,09/26/2026,Europe,Social
+cust_00305,16-Jul-2025,Europe,Referral
+cust_00224,06/06/2026,Europe,Referral
+cust_00533,06/18/2026,Europe,Paid Search
+cust_01014,21-Jun-2025,North America,Paid Search
+cust_00160,15-Nov-2025,North America,Partner
+cust_00901,18-Jul-2025,Europe,Paid Search
+cust_00689,07-Apr-2026,Asia Pacific,Referral
+cust_00991,03-Jul-2025,North America,Social
+cust_00544,02/13/2025,North America,Partner
+cust_00365,10/01/2026,North America,Paid Search
+cust_00098,2026-10-06,North America,Referral
+cust_01157,06/07/2025,North America,Partner
+cust_00935,2026-10-16,North America,Referral
+cust_00460,2025-12-18,Europe,Paid Search
+cust_00748,02/13/2026,North America,Social
+cust_01125,2026-05-17,North America,Partner
+cust_00415,20-Sep-2025,North America,Paid Search
+cust_00485,08/05/2025,Latin America,Partner
+cust_00782,08/10/2025,North America,Paid Search
+cust_01195,06-Aug-2026,Europe,Paid Search
+cust_00949,27-Feb-2026,North America,Paid Search
+cust_01046,08-Aug-2025,Europe,Organic
+cust_00102,20-Mar-2026,Europe,Organic
+cust_00716,02-Sep-2025,North America,Paid Search
+cust_00246,2025-01-06,Europe,Partner
+cust_01074,24-Apr-2025,Asia Pacific,Partner
+cust_01192,2026-03-19,Europe,Paid Search
+cust_00761,28-May-2026,Asia Pacific,Partner
+cust_00203,2025-08-21,North America,Organic
+cust_00970,08/21/2026,North America,Social
+cust_00274,08/28/2026,North America,Social
+cust_00648,27-Sep-2026,North America,Social
+cust_00258,19-Jun-2026,Asia Pacific,Referral
+cust_00780,2026-06-10,Europe,Paid Search
+cust_00641,2026-09-08,North America,Referral
+cust_01153,2026-04-05,Latin America,Paid Search
+cust_01065,09/26/2026,North America,Social
+cust_00668,08-Oct-2026,Europe,Referral
+cust_00020,12/07/2025,North America,Partner
+cust_01132,08-Oct-2025,Europe,Referral
+cust_00590,11/03/2026,Asia Pacific,Organic
+cust_01102,2026-04-12,Asia Pacific,Organic
+cust_00395,24-Mar-2026,North America,Organic
+cust_00308,06/26/2025,North America,Social
+cust_00234,08/08/2026,Europe,Referral
+cust_00408,08/12/2026,North America,Organic
+cust_00988,10/01/2026,Europe,Referral
+cust_01111,2026-10-17,Europe,Organic
+cust_01197,04-Jan-2025,North America,Organic
+cust_00764,2026-04-01,North America,Social
+cust_01094,2026-02-03,Europe,Organic
+cust_00194,08-Jun-2026,Europe,Paid Search
+cust_01013,2025-08-22,North America,Paid Search
+cust_00418,06/04/2026,Europe,Partner
+cust_00985,04/22/2025,North America,Paid Search
+cust_01105,11-Oct-2026,Latin America,Paid Search
+cust_00600,18-Feb-2025,North America,Partner
+cust_00042,2026-08-19,North America,Organic
+cust_00791,2025-02-13,North America,Organic
+cust_00891,05/26/2025,Europe,Organic
+cust_01059,27-Nov-2025,North America,Partner
+cust_00844,2026-04-13,Latin America,Social
+cust_00267,21-Apr-2026,North America,Partner
+cust_00195,2026-05-27,Latin America,Organic
+cust_00032,2025-12-16,North America,Social
+cust_00055,11/14/2025,Europe,Organic
+cust_00778,2026-10-03,North America,Organic
+cust_00574,07/04/2025,North America,Social
+cust_00836,02-Mar-2026,North America,Organic
+cust_01185,07-Sep-2026,North America,Referral
+cust_00207,2026-07-24,North America,Partner
+cust_00939,07/26/2026,North America,Social
+cust_00270,11-Jul-2026,North America,Paid Search
+cust_00450,03-Aug-2026,North America,Partner
+cust_00318,2026-05-08,North America,Partner
+cust_00213,10/05/2025,North America,Paid Search
+cust_00289,2026-10-24,North America,Organic
+cust_00714,11/05/2026,Latin America,Referral
+cust_00198,21-Feb-2026,North America,Organic
+cust_00990,11/02/2026,North America,Partner
+cust_01018,12-Oct-2026,North America,Referral
+cust_00423,04-Sep-2026,Asia Pacific,Paid Search
+cust_01045,2025-03-14,North America,Partner
+cust_00369,2026-06-13,Latin America,Social
+cust_00905,2026-09-19,North America,Referral
+cust_00204,2026-08-23,North America,Referral
+cust_01020,12/05/2025,Asia Pacific,Referral
+cust_00710,2026-06-22,North America,Organic
+cust_01142,2026-10-01,North America,Social
+cust_00916,2025-08-12,North America,Organic
+cust_01191,19-Jul-2026,North America,Social
+cust_00840,17-Apr-2025,Europe,Social
+cust_00106,17-Nov-2025,North America,Referral
+cust_00044,26-Apr-2026,Europe,Organic
+cust_01135,01/23/2026,Asia Pacific,Organic
+cust_00889,15-Feb-2026,North America,Social
+cust_00729,05/13/2026,North America,Organic
+cust_00202,24-Jul-2025,North America,Partner
+cust_00576,22-Dec-2025,North America,Organic
+cust_00894,28-Jul-2025,North America,Referral
+cust_00480,01/25/2025,North America,Partner
+cust_00131,2025-12-27,North America,Partner
+cust_01009,07/13/2026,Europe,Paid Search
+cust_00080,2026-08-02,North America,Paid Search
+cust_01188,2025-05-09,North America,Partner
+cust_00980,11/23/2025,North America,Paid Search
+cust_00013,26-Mar-2026,Europe,Paid Search
+cust_00233,19-Oct-2025,North America,Paid Search
+cust_00084,03/13/2026,North America,Social
+cust_00425,21-Jan-2026,Europe,Paid Search
+cust_00555,06/28/2026,North America,Social
+cust_00041,11-Nov-2026,North America,Partner
+cust_01049,11/05/2026,Latin America,Partner
+cust_01184,22-Apr-2026,Europe,Partner
+cust_00491,10/25/2026,North America,Paid Search
+cust_00237,11/07/2026,Europe,Paid Search
+cust_00446,18-Dec-2025,North America,Paid Search
+cust_00893,2025-09-12,Asia Pacific,Social
+cust_01089,2025-08-24,North America,Partner
+cust_00320,15-Oct-2026,Europe,Partner
+cust_00814,13-Aug-2025,North America,Organic
+cust_00461,06/13/2025,Asia Pacific,Referral
+cust_00519,2026-10-26,Latin America,Paid Search
+cust_00349,07/14/2026,North America,Referral
+cust_00398,02/17/2025,North America,Partner
+cust_00674,20-Feb-2026,Latin America,Organic
+cust_01056,2025-07-09,North America,Partner
+cust_01026,2025-08-19,North America,Paid Search
+cust_00849,05/07/2026,North America,Paid Search
+cust_00653,2026-08-26,North America,Paid Search
+cust_00551,2025-11-03,North America,Organic
+cust_00191,03-May-2025,North America,Partner
+cust_00309,06/06/2026,Latin America,Partner
+cust_00210,19-Oct-2026,North America,Paid Search
+cust_00529,10-Jan-2026,North America,Paid Search
+cust_00059,06-Apr-2026,Europe,Social
+cust_00010,04/14/2025,North America,Referral
+cust_01169,11/14/2025,Europe,Social
+cust_00978,06/11/2026,Europe,Organic
+cust_00120,2025-07-02,North America,Organic
+cust_00630,11/02/2025,North America,Organic
+cust_00632,01-Nov-2025,Asia Pacific,Social
+cust_00565,2026-08-22,North America,Social
+cust_01150,2026-02-02,Latin America,Paid Search
+cust_00438,10/28/2025,North America,Partner
+cust_00003,10-Mar-2025,Europe,Referral
+cust_01123,11/26/2026,North America,Paid Search
+cust_00062,10-Jun-2026,North America,Organic
+cust_01198,04/09/2025,Europe,Referral
+cust_00662,19-May-2025,Europe,Social
+cust_00282,2025-02-09,Europe,Paid Search
+cust_00448,2026-02-23,North America,Referral
+cust_00744,12-Jun-2025,Europe,Social
+cust_00348,04/16/2025,Latin America,Paid Search
+cust_00598,20-Jul-2026,Asia Pacific,Paid Search
+cust_00569,2025-09-09,North America,Referral
+cust_00068,05/24/2026,North America,Social
+cust_00866,24-Jun-2026,Europe,Organic
+cust_00872,2025-12-19,North America,Partner
+cust_01044,16-Nov-2026,Europe,Referral
+cust_00577,08-Nov-2025,Asia Pacific,Social
+cust_00906,11/23/2026,North America,Partner
+cust_00681,19-Jun-2026,North America,Partner
+cust_00319,2025-11-10,North America,Organic
+cust_00416,02/08/2026,Latin America,Paid Search
+cust_00296,07/08/2026,North America,Partner
+cust_00231,2025-12-04,North America,Paid Search
+cust_01116,2026-08-23,North America,Organic
+cust_00368,2025-01-10,Europe,Social
+cust_00572,04/12/2026,Asia Pacific,Social
+cust_00345,10-Jan-2025,Asia Pacific,Organic
+cust_01141,01/12/2026,North America,Referral
+cust_01050,06/25/2026,North America,Paid Search
+cust_00045,24-Sep-2026,Latin America,Organic
+cust_00218,11/10/2025,Europe,Organic
+cust_00346,08/15/2026,Latin America,Partner
+cust_00694,08-Jun-2026,Europe,Social
+cust_00286,2025-03-07,Europe,Paid Search
+cust_00275,27-Nov-2026,Asia Pacific,Organic
+cust_00902,19-Jul-2025,Latin America,Organic
+cust_00926,26-Oct-2026,North America,Paid Search
+cust_00153,2025-04-09,Europe,Partner
+cust_00344,07/07/2026,Europe,Paid Search
+cust_00452,2026-09-06,Europe,Partner
+cust_00539,04/15/2026,North America,Partner
+cust_00596,22-Sep-2026,Europe,Paid Search
+cust_00934,2026-02-11,Europe,Social
+cust_01084,11/20/2026,Europe,Referral
+cust_00373,07-Aug-2026,Europe,Partner
+cust_00228,02-Dec-2025,North America,Paid Search
+cust_00093,27-May-2026,Europe,Referral
