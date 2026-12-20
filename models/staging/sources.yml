@@ -1,0 +1,17 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    description: Synthetic source tables loaded exactly as received (all VARCHAR).
+    tables:
+      - name: raw_customers
+      - name: raw_subscriptions
+      - name: raw_payments
+      - name: raw_usage_events
+      - name: raw_plan_changes
+      - name: raw_cancellations
+      - name: current_subscription_state
+        description: >
+          Operational current-state table. It OVERWRITES each subscription's
+          current plan/status, so history only exists because the dbt
+          snapshot (snap_subscription_plan) captures it between loads.
