@@ -1,0 +1,26 @@
+name: dbt build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  dbt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dbt-duckdb
+        run: pip install dbt-duckdb
+      - name: Generate synthetic data
+        run: python scripts/generate_data.py
+      - name: Load raw + current-state load 1, snapshot
+        run: |
+          python scripts/load_raw.py 1
+          dbt snapshot --profiles-dir .
+      - name: Overwrite current-state with load 2
+        run: python scripts/load_raw.py 2
+      - name: Build models, snapshot and tests
+        run: dbt build --profiles-dir .
