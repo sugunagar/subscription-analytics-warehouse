@@ -1,0 +1,195 @@
+subscription_id,customer_id,cancel_requested_date,paid_through_date,cancellation_reason
+sub_cust_00001_1,cust_00001,2026-08-19,2026-08-31,too expensive
+sub_cust_00002_1,cust_00002,2026-09-06,2026-09-30,missing features
+sub_cust_00006_1,cust_00006,2026-06-10,2026-06-30,not using it
+sub_cust_00011_1,cust_00011,2026-04-14,2026-04-30,switched provider
+sub_cust_00018_1,cust_00018,2026-02-24,2026-02-28,missing features
+sub_cust_00020_1,cust_00020,2026-02-14,2026-02-28,not using it
+sub_cust_00023_1,cust_00023,2026-05-15,2026-05-31,not using it
+sub_cust_00033_1,cust_00033,2026-01-17,2026-01-31,switched provider
+sub_cust_00036_1,cust_00036,2026-07-10,2026-07-31,switched provider
+sub_cust_00052_1,cust_00052,2026-11-04,2026-11-30,switched provider
+sub_cust_00055_1,cust_00055,2026-08-19,2026-08-31,missing features
+sub_cust_00063_1,cust_00063,2026-04-23,2026-04-30,not using it
+sub_cust_00070_1,cust_00070,2026-10-12,2026-10-31,not using it
+sub_cust_00074_1,cust_00074,2026-09-20,2026-09-30,not using it
+sub_cust_00083_1,cust_00083,2025-09-17,2025-09-30,missing features
+sub_cust_00105_1,cust_00105,2026-02-03,2026-02-28,not using it
+sub_cust_00107_1,cust_00107,2026-02-10,2026-02-28,switched provider
+sub_cust_00125_1,cust_00125,2026-03-06,2026-03-31,missing features
+sub_cust_00132_1,cust_00132,2026-05-20,2026-05-31,missing features
+sub_cust_00141_1,cust_00141,2026-07-20,2026-07-31,too expensive
+sub_cust_00147_1,cust_00147,2026-11-19,2026-11-30,too expensive
+sub_cust_00160_1,cust_00160,2026-09-15,2026-09-30,not using it
+sub_cust_00170_1,cust_00170,2026-03-19,2026-03-31,switched provider
+sub_cust_00180_1,cust_00180,2025-12-07,2025-12-31,missing features
+sub_cust_00182_1,cust_00182,2026-11-18,2026-11-30,not using it
+sub_cust_00184_1,cust_00184,2025-12-19,2025-12-31,too expensive
+sub_cust_00188_1,cust_00188,2026-06-07,2026-06-30,missing features
+sub_cust_00198_1,cust_00198,2026-04-18,2026-04-30,missing features
+sub_cust_00200_1,cust_00200,2026-01-09,2026-01-31,switched provider
+sub_cust_00217_1,cust_00217,2025-09-23,2025-09-30,missing features
+sub_cust_00219_1,cust_00219,2025-11-06,2025-11-30,not using it
+sub_cust_00220_1,cust_00220,2025-11-09,2025-11-30,switched provider
+sub_cust_00223_1,cust_00223,2026-07-05,2026-07-31,missing features
+sub_cust_00236_1,cust_00236,2025-12-22,2025-12-31,not using it
+sub_cust_00244_1,cust_00244,2026-10-03,2026-10-31,not using it
+sub_cust_00246_1,cust_00246,2025-04-25,2025-04-30,missing features
+sub_cust_00252_1,cust_00252,2026-07-23,2026-07-31,too expensive
+sub_cust_00263_1,cust_00263,2026-02-11,2026-02-28,switched provider
+sub_cust_00267_1,cust_00267,2026-10-24,2026-10-31,not using it
+sub_cust_00268_1,cust_00268,2025-10-10,2025-10-31,missing features
+sub_cust_00269_1,cust_00269,2026-02-08,2026-02-28,not using it
+sub_cust_00274_1,cust_00274,2026-10-14,2026-10-31,missing features
+sub_cust_00282_1,cust_00282,2026-04-03,2026-04-30,switched provider
+sub_cust_00295_1,cust_00295,2025-10-19,2025-10-31,switched provider
+sub_cust_00303_1,cust_00303,2025-12-06,2025-12-31,missing features
+sub_cust_00306_1,cust_00306,2026-10-09,2026-10-31,not using it
+sub_cust_00310_1,cust_00310,2026-11-20,2026-11-30,switched provider
+sub_cust_00312_1,cust_00312,2025-05-09,2025-05-31,too expensive
+sub_cust_00315_1,cust_00315,2026-09-04,2026-09-30,switched provider
+sub_cust_00350_1,cust_00350,2026-08-17,2026-08-31,switched provider
+sub_cust_00353_1,cust_00353,2025-09-03,2025-09-30,not using it
+sub_cust_00363_1,cust_00363,2026-09-03,2026-09-30,too expensive
+sub_cust_00366_1,cust_00366,2026-10-25,2026-10-31,not using it
+sub_cust_00367_1,cust_00367,2026-11-21,2026-11-30,missing features
+sub_cust_00374_1,cust_00374,2025-07-20,2025-07-31,too expensive
+sub_cust_00391_1,cust_00391,2026-01-15,2026-01-31,switched provider
+sub_cust_00393_1,cust_00393,2026-08-22,2026-08-31,missing features
+sub_cust_00399_1,cust_00399,2026-03-16,2026-03-31,too expensive
+sub_cust_00409_1,cust_00409,2026-07-24,2026-07-31,missing features
+sub_cust_00414_1,cust_00414,2026-09-07,2026-09-30,switched provider
+sub_cust_00420_1,cust_00420,2026-10-12,2026-10-31,not using it
+sub_cust_00431_1,cust_00431,2025-06-04,2025-06-30,not using it
+sub_cust_00435_1,cust_00435,2026-07-11,2026-07-31,not using it
+sub_cust_00445_1,cust_00445,2026-04-03,2026-04-30,missing features
+sub_cust_00447_1,cust_00447,2025-10-23,2025-10-31,too expensive
+sub_cust_00448_1,cust_00448,2026-04-16,2026-04-30,not using it
+sub_cust_00449_1,cust_00449,2025-10-25,2025-10-31,switched provider
+sub_cust_00451_1,cust_00451,2026-07-03,2026-07-31,switched provider
+sub_cust_00468_1,cust_00468,2026-07-11,2026-07-31,switched provider
+sub_cust_00469_1,cust_00469,2026-04-08,2026-04-30,switched provider
+sub_cust_00492_1,cust_00492,2026-03-25,2026-03-31,missing features
+sub_cust_00495_1,cust_00495,2026-02-15,2026-02-28,too expensive
+sub_cust_00509_1,cust_00509,2025-09-05,2025-09-30,not using it
+sub_cust_00513_1,cust_00513,2025-10-07,2025-10-31,switched provider
+sub_cust_00514_1,cust_00514,2026-01-04,2026-01-31,too expensive
+sub_cust_00515_1,cust_00515,2026-06-06,2026-06-30,not using it
+sub_cust_00516_1,cust_00516,2025-09-09,2025-09-30,switched provider
+sub_cust_00517_1,cust_00517,2026-02-10,2026-02-28,missing features
+sub_cust_00520_1,cust_00520,2026-11-24,2026-11-30,switched provider
+sub_cust_00526_1,cust_00526,2025-06-11,2025-06-30,not using it
+sub_cust_00527_1,cust_00527,2026-07-06,2026-07-31,too expensive
+sub_cust_00533_1,cust_00533,2026-08-06,2026-08-31,switched provider
+sub_cust_00536_1,cust_00536,2025-12-20,2025-12-31,not using it
+sub_cust_00541_1,cust_00541,2026-10-03,2026-10-31,too expensive
+sub_cust_00553_1,cust_00553,2026-10-17,2026-10-31,not using it
+sub_cust_00563_1,cust_00563,2026-02-10,2026-02-28,missing features
+sub_cust_00566_1,cust_00566,2026-02-08,2026-02-28,switched provider
+sub_cust_00567_1,cust_00567,2026-10-19,2026-10-31,switched provider
+sub_cust_00578_1,cust_00578,2026-04-12,2026-04-30,not using it
+sub_cust_00582_1,cust_00582,2026-10-17,2026-10-31,too expensive
+sub_cust_00583_1,cust_00583,2026-07-15,2026-07-31,missing features
+sub_cust_00585_1,cust_00585,2026-10-06,2026-10-31,switched provider
+sub_cust_00586_1,cust_00586,2026-08-14,2026-08-31,switched provider
+sub_cust_00588_1,cust_00588,2025-05-21,2025-05-31,not using it
+sub_cust_00606_1,cust_00606,2026-10-23,2026-10-31,not using it
+sub_cust_00611_1,cust_00611,2026-09-03,2026-09-30,too expensive
+sub_cust_00617_1,cust_00617,2026-06-05,2026-06-30,missing features
+sub_cust_00624_1,cust_00624,2026-04-13,2026-04-30,switched provider
+sub_cust_00630_1,cust_00630,2026-01-20,2026-01-31,too expensive
+sub_cust_00631_1,cust_00631,2026-07-16,2026-07-31,too expensive
+sub_cust_00644_1,cust_00644,2026-10-24,2026-10-31,not using it
+sub_cust_00647_1,cust_00647,2025-11-15,2025-11-30,too expensive
+sub_cust_00658_1,cust_00658,2026-01-20,2026-01-31,missing features
+sub_cust_00669_1,cust_00669,2025-11-08,2025-11-30,not using it
+sub_cust_00677_1,cust_00677,2025-06-21,2025-06-30,missing features
+sub_cust_00686_1,cust_00686,2026-08-22,2026-08-31,missing features
+sub_cust_00691_1,cust_00691,2026-02-18,2026-02-28,missing features
+sub_cust_00697_1,cust_00697,2026-09-21,2026-09-30,switched provider
+sub_cust_00700_1,cust_00700,2026-08-06,2026-08-31,not using it
+sub_cust_00701_1,cust_00701,2026-11-19,2026-11-30,switched provider
+sub_cust_00711_1,cust_00711,2025-05-22,2025-05-31,switched provider
+sub_cust_00715_1,cust_00715,2026-01-21,2026-01-31,not using it
+sub_cust_00716_1,cust_00716,2026-02-09,2026-02-28,too expensive
+sub_cust_00716_2,cust_00716,2026-09-21,2026-09-30,too expensive
+sub_cust_00724_1,cust_00724,2025-09-25,2025-09-30,switched provider
+sub_cust_00737_1,cust_00737,2026-09-23,2026-09-30,switched provider
+sub_cust_00752_1,cust_00752,2025-11-10,2025-11-30,missing features
+sub_cust_00755_1,cust_00755,2026-01-12,2026-01-31,switched provider
+sub_cust_00789_1,cust_00789,2025-10-11,2025-10-31,switched provider
+sub_cust_00794_1,cust_00794,2026-01-09,2026-01-31,too expensive
+sub_cust_00796_1,cust_00796,2026-08-21,2026-08-31,not using it
+sub_cust_00805_1,cust_00805,2026-06-19,2026-06-30,missing features
+sub_cust_00811_1,cust_00811,2026-03-08,2026-03-31,not using it
+sub_cust_00813_1,cust_00813,2026-08-05,2026-08-31,not using it
+sub_cust_00814_1,cust_00814,2026-03-25,2026-03-31,too expensive
+sub_cust_00818_1,cust_00818,2026-02-08,2026-02-28,not using it
+sub_cust_00819_1,cust_00819,2025-12-21,2025-12-31,missing features
+sub_cust_00826_1,cust_00826,2025-10-20,2025-10-31,missing features
+sub_cust_00830_1,cust_00830,2026-11-17,2026-11-30,too expensive
+sub_cust_00831_1,cust_00831,2026-04-12,2026-04-30,too expensive
+sub_cust_00832_1,cust_00832,2026-11-12,2026-11-30,missing features
+sub_cust_00835_1,cust_00835,2026-01-12,2026-01-31,switched provider
+sub_cust_00835_2,cust_00835,2026-09-16,2026-09-30,missing features
+sub_cust_00838_1,cust_00838,2025-11-22,2025-11-30,switched provider
+sub_cust_00842_1,cust_00842,2026-11-25,2026-11-30,not using it
+sub_cust_00860_1,cust_00860,2025-12-20,2025-12-31,switched provider
+sub_cust_00861_1,cust_00861,2026-09-09,2026-09-30,too expensive
+sub_cust_00863_1,cust_00863,2026-11-18,2026-11-30,not using it
+sub_cust_00864_1,cust_00864,2026-03-07,2026-03-31,missing features
+sub_cust_00871_1,cust_00871,2025-07-15,2025-07-31,not using it
+sub_cust_00875_1,cust_00875,2026-02-22,2026-02-28,switched provider
+sub_cust_00879_1,cust_00879,2026-10-11,2026-10-31,not using it
+sub_cust_00891_1,cust_00891,2026-03-24,2026-03-31,too expensive
+sub_cust_00896_1,cust_00896,2026-08-18,2026-08-31,switched provider
+sub_cust_00901_1,cust_00901,2025-12-15,2025-12-31,switched provider
+sub_cust_00903_1,cust_00903,2026-01-14,2026-01-31,switched provider
+sub_cust_00928_1,cust_00928,2026-09-09,2026-09-30,switched provider
+sub_cust_00936_1,cust_00936,2026-11-22,2026-11-30,too expensive
+sub_cust_00964_1,cust_00964,2026-06-17,2026-06-30,missing features
+sub_cust_00966_1,cust_00966,2026-05-25,2026-05-31,too expensive
+sub_cust_00968_1,cust_00968,2026-08-06,2026-08-31,missing features
+sub_cust_00974_1,cust_00974,2025-10-12,2025-10-31,missing features
+sub_cust_00987_1,cust_00987,2026-05-10,2026-05-31,switched provider
+sub_cust_00989_1,cust_00989,2026-04-04,2026-04-30,not using it
+sub_cust_00991_1,cust_00991,2025-10-15,2025-10-31,missing features
+sub_cust_00994_1,cust_00994,2026-10-04,2026-10-31,switched provider
+sub_cust_01012_1,cust_01012,2026-11-20,2026-11-30,missing features
+sub_cust_01013_1,cust_01013,2026-04-07,2026-04-30,not using it
+sub_cust_01014_1,cust_01014,2026-02-03,2026-02-28,switched provider
+sub_cust_01019_1,cust_01019,2026-10-13,2026-10-31,missing features
+sub_cust_01027_1,cust_01027,2026-01-14,2026-01-31,switched provider
+sub_cust_01028_1,cust_01028,2026-05-25,2026-05-31,not using it
+sub_cust_01031_1,cust_01031,2025-12-11,2025-12-31,missing features
+sub_cust_01031_2,cust_01031,2026-08-25,2026-08-31,switched provider
+sub_cust_01035_1,cust_01035,2025-06-24,2025-06-30,missing features
+sub_cust_01039_1,cust_01039,2026-05-13,2026-05-31,missing features
+sub_cust_01042_1,cust_01042,2026-11-24,2026-11-30,missing features
+sub_cust_01043_1,cust_01043,2026-08-10,2026-08-31,missing features
+sub_cust_01051_1,cust_01051,2026-06-11,2026-06-30,too expensive
+sub_cust_01055_1,cust_01055,2025-08-06,2025-08-31,switched provider
+sub_cust_01056_1,cust_01056,2026-02-23,2026-02-28,not using it
+sub_cust_01068_1,cust_01068,2026-01-13,2026-01-31,switched provider
+sub_cust_01071_1,cust_01071,2026-11-19,2026-11-30,switched provider
+sub_cust_01074_1,cust_01074,2026-03-21,2026-03-31,switched provider
+sub_cust_01075_1,cust_01075,2026-05-06,2026-05-31,too expensive
+sub_cust_01076_1,cust_01076,2026-07-20,2026-07-31,too expensive
+sub_cust_01089_1,cust_01089,2026-10-06,2026-10-31,missing features
+sub_cust_01090_1,cust_01090,2026-06-16,2026-06-30,switched provider
+sub_cust_01094_1,cust_01094,2026-04-04,2026-04-30,not using it
+sub_cust_01100_1,cust_01100,2026-06-16,2026-06-30,too expensive
+sub_cust_01117_1,cust_01117,2026-05-09,2026-05-31,switched provider
+sub_cust_01126_1,cust_01126,2025-11-20,2025-11-30,switched provider
+sub_cust_01131_1,cust_01131,2026-07-24,2026-07-31,missing features
+sub_cust_01139_1,cust_01139,2025-09-11,2025-09-30,not using it
+sub_cust_01143_1,cust_01143,2025-06-04,2025-06-30,switched provider
+sub_cust_01148_1,cust_01148,2026-06-25,2026-06-30,too expensive
+sub_cust_01150_1,cust_01150,2026-09-19,2026-09-30,too expensive
+sub_cust_01162_1,cust_01162,2026-04-11,2026-04-30,switched provider
+sub_cust_01172_1,cust_01172,2025-08-17,2025-08-31,not using it
+sub_cust_01175_1,cust_01175,2026-11-19,2026-11-30,switched provider
+sub_cust_01183_1,cust_01183,2026-08-03,2026-08-31,switched provider
+sub_cust_01189_1,cust_01189,2025-06-07,2025-06-30,switched provider
+sub_cust_01192_1,cust_01192,2026-11-06,2026-11-30,switched provider
+sub_cust_01198_1,cust_01198,2026-03-15,2026-03-31,too expensive
